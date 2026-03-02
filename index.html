@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>instasino.nl | Online Game Trends in the Netherlands</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <meta name="description" content="instasino.nl is an independent platform exploring online game trends in the Netherlands. Insights into popular game formats, player behavior and digital gaming culture.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+  </style>
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__container">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-mark"></span>
+        <span class="header__logo-text">instasino<span>.nl</span></span>
+      </a>
+
+      <nav class="header__nav">
+        <a href="#formats" class="header__link">Game Formats</a>
+        <a href="#market" class="header__link">Dutch Market</a>
+        <a href="#trends" class="header__link">Trends</a>
+        <a href="#faq" class="header__link">FAQ</a>
+      </nav>
+
+      <a href="#responsible" class="header__cta">Responsible Play</a>
+<!--      <button class="header__cta">Responsible Play</button>-->
+
+      <button class="header__burger" id="burger">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="header__mobile" id="mobileMenu">
+      <a href="#trends">Trends</a>
+      <a href="#formats">Game Formats</a>
+      <a href="#market">Dutch Market</a>
+      <a href="#faq">FAQ</a>
+      <button class="header__mobile-cta">Responsible Play</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero__container">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Digital Insights</span>
+          <h1 class="hero__title">
+            Online Game Trends<br>
+            in the Netherlands
+          </h1>
+          <p class="hero__subtitle">
+            Insights into popular game formats, player habits
+            and the evolution of digital entertainment.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#trends" class="hero__btn hero__btn--primary">Explore Trends</a>
+            <a href="#market" class="hero__btn hero__btn--ghost">Market Overview</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero-stat">
+              <strong class="hero-stat__value" data-count="68">0</strong>
+              <span class="hero-stat__label">Mobile-first players</span>
+            </div>
+            <div class="hero-stat">
+              <strong class="hero-stat__value" data-count="42">0</strong>
+              <span class="hero-stat__label">Short-session games</span>
+            </div>
+            <div class="hero-stat">
+              <strong class="hero-stat__value" data-count="5">0</strong>
+              <span class="hero-stat__label">Key game formats</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card hero-card--orange">
+            <span class="hero-card__label">Trending</span>
+            <strong class="hero-card__title">Instant Games</strong>
+            <span class="hero-card__meta">Fast · Casual · Skill-based</span>
+          </div>
+
+          <div class="hero-card">
+            <span class="hero-card__label">Growth</span>
+            <strong class="hero-card__title">Mobile Gaming</strong>
+            <span class="hero-card__meta">Smartphones dominate</span>
+          </div>
+
+          <div class="hero-card">
+            <span class="hero-card__label">Behavior</span>
+            <strong class="hero-card__title">Short Sessions</strong>
+            <span class="hero-card__meta">3–7 minutes average</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="formats" id="formats">
+      <div class="formats__container">
+        <div class="formats__header">
+          <span class="formats__eyebrow">Insights</span>
+          <h2 class="formats__title">Trending Game Formats</h2>
+          <p class="formats__subtitle">
+            Key online game formats shaping player behavior in the Netherlands.
+          </p>
+        </div>
+
+        <div class="formats__filters">
+          <button class="formats__filter active" data-filter="all">All</button>
+          <button class="formats__filter" data-filter="instant">Instant</button>
+          <button class="formats__filter" data-filter="casual">Casual</button>
+          <button class="formats__filter" data-filter="skill">Skill-based</button>
+          <button class="formats__filter" data-filter="social">Social</button>
+        </div>
+
+        <div class="formats__grid">
+          <article class="format-card" data-type="instant">
+            <div class="format-card__media">
+              <img src="images/formats1.png" alt="Instant game formats">
+            </div>
+            <div class="format-card__content">
+              <span class="format-card__tag">Instant</span>
+              <h3 class="format-card__title">Instant Games</h3>
+              <p class="format-card__desc">
+                Ultra-short sessions built for quick engagement and frequent returns.
+              </p>
+              <div class="format-card__meta">
+                <span>30s–3m sessions</span>
+                <span>Mobile-first</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="format-card" data-type="casual">
+            <div class="format-card__media">
+              <img src="images/formats2.png" alt="Casual gaming formats">
+            </div>
+            <div class="format-card__content">
+              <span class="format-card__tag">Casual</span>
+              <h3 class="format-card__title">Casual Games</h3>
+              <p class="format-card__desc">
+                Accessible formats focused on simplicity, comfort and low entry barriers.
+              </p>
+              <div class="format-card__meta">
+                <span>Relaxed pace</span>
+                <span>Wide audience</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="format-card" data-type="skill">
+            <div class="format-card__media">
+              <img src="images/formats3.png" alt="Skill based game formats">
+            </div>
+            <div class="format-card__content">
+              <span class="format-card__tag">Skill</span>
+              <h3 class="format-card__title">Skill-Based Play</h3>
+              <p class="format-card__desc">
+                Formats where outcomes depend on player decisions, timing and mastery.
+              </p>
+              <div class="format-card__meta">
+                <span>Player control</span>
+                <span>High engagement</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="format-card" data-type="social">
+            <div class="format-card__media">
+              <img src="images/formats4.png" alt="Social game formats">
+            </div>
+            <div class="format-card__content">
+              <span class="format-card__tag">Social</span>
+              <h3 class="format-card__title">Social Games</h3>
+              <p class="format-card__desc">
+                Shared experiences built around interaction, cooperation and competition.
+              </p>
+              <div class="format-card__meta">
+                <span>Multiplayer</span>
+                <span>Community-driven</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="market" id="market">
+      <div class="market__container">
+        <div class="market__header">
+          <span class="market__eyebrow">Netherlands</span>
+          <h2 class="market__title">
+            How People Play Games<br>
+            in the Netherlands
+          </h2>
+          <p class="market__subtitle">
+            Clear signals shaping modern online gaming behavior.
+          </p>
+        </div>
+
+        <div class="market__grid">
+          <div class="market-card">
+            <strong class="market-card__value" data-count="68">0</strong>
+            <span class="market-card__label">Mobile-first players</span>
+          </div>
+
+          <div class="market-card">
+            <strong class="market-card__value" data-count="54">0</strong>
+            <span class="market-card__label">Short session preference</span>
+          </div>
+
+          <div class="market-card">
+            <strong class="market-card__value" data-count="41">0</strong>
+            <span class="market-card__label">Casual game dominance</span>
+          </div>
+
+          <div class="market-card">
+            <strong class="market-card__value" data-count="29">0</strong>
+            <span class="market-card__label">Social-driven play</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="why" id="trends">
+      <div class="why__container">
+        <div class="why__intro">
+          <span class="why__eyebrow">Context</span>
+          <h2 class="why__title">
+            Why Online Game Trends<br>
+            Matter Today
+          </h2>
+          <p class="why__lead">
+            Online gaming is no longer defined by long sessions or complex mechanics.
+            Modern players choose formats that fit naturally into daily digital life.
+          </p>
+        </div>
+
+        <div class="why__grid">
+          <div class="why-card">
+            <strong class="why-card__title">Short Sessions</strong>
+            <p class="why-card__text">
+              Players increasingly prefer experiences that last minutes, not hours,
+              allowing games to fit between daily activities.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <strong class="why-card__title">Mobile Dominance</strong>
+            <p class="why-card__text">
+              Smartphones have become the primary gaming device,
+              shaping formats around touch, speed and accessibility.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <strong class="why-card__title">Skill & Control</strong>
+            <p class="why-card__text">
+              Players value agency and decision-making,
+              moving away from purely random outcomes.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <strong class="why-card__title">Social Interaction</strong>
+            <p class="why-card__text">
+              Shared experiences, competition and cooperation
+              drive engagement across modern online formats.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="responsible" id="responsible">
+      <div class="responsible__container">
+        <div class="responsible__layout">
+          <div class="responsible__content">
+            <span class="responsible__eyebrow">Digital Wellbeing</span>
+            <h2 class="responsible__title">
+              Responsible Digital Play
+            </h2>
+            <p class="responsible__lead">
+              Online games are part of modern digital entertainment.
+              Understanding boundaries, intent and healthy habits
+              is essential for a balanced digital lifestyle.
+            </p>
+
+            <ul class="responsible__points">
+              <li>Informational and editorial platform</li>
+              <li>No monetization or wagering mechanics</li>
+              <li>Focus on trends, formats and culture</li>
+              <li>Designed for conscious adult audiences</li>
+            </ul>
+          </div>
+
+          <div class="responsible__grid">
+            <div class="responsible-card">
+              <span class="responsible-card__icon"></span>
+              <strong class="responsible-card__title">Entertainment Only</strong>
+              <p class="responsible-card__text">
+                This platform explores online gaming as a form
+                of digital entertainment and cultural expression.
+              </p>
+            </div>
+
+            <div class="responsible-card">
+              <span class="responsible-card__icon"></span>
+              <strong class="responsible-card__title">No Real Money</strong>
+              <p class="responsible-card__text">
+                We do not promote or encourage games involving
+                financial risk or real-money wagering.
+              </p>
+            </div>
+
+            <div class="responsible-card">
+              <span class="responsible-card__icon"></span>
+              <strong class="responsible-card__title">Time Awareness</strong>
+              <p class="responsible-card__text">
+                Short sessions and mindful engagement support
+                a healthy balance with everyday digital life.
+              </p>
+            </div>
+
+            <div class="responsible-card responsible-card--accent">
+              <span class="responsible-card__icon"></span>
+              <strong class="responsible-card__title">Editorial Focus</strong>
+              <p class="responsible-card__text">
+                The platform provides independent insights
+                into online game trends, formats and digital culture.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="faq faq--light" id="faq">
+      <div class="faq__container">
+        <div class="faq__header">
+          <span class="faq__eyebrow">FAQ</span>
+          <h2 class="faq__title">Frequently Asked Questions</h2>
+          <p class="faq__subtitle">
+            Clear answers about online game trends,
+            formats and responsible digital entertainment.
+          </p>
+        </div>
+
+        <div class="faq__list">
+          <div class="faq-item">
+            <button class="faq-item__head">
+              <span>What are online game trends?</span>
+              <i class="faq-item__icon"></i>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                Online game trends describe how player behavior,
+                game formats and digital habits evolve over time.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__head">
+              <span>Are instant and casual games gambling?</span>
+              <i class="faq-item__icon"></i>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                No. These formats focus on entertainment,
+                accessibility and short sessions without real-money wagering.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__head">
+              <span>Why are short-session games popular in the Netherlands?</span>
+              <i class="faq-item__icon"></i>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                They fit modern lifestyles, allowing players to engage quickly
+                across mobile and desktop devices.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__head">
+              <span>Does this platform promote real-money gaming?</span>
+              <i class="faq-item__icon"></i>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                No. This platform is informational and focuses on trends,
+                formats and digital gaming culture only.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__head">
+              <span>Who is this website intended for?</span>
+              <i class="faq-item__icon"></i>
+            </button>
+            <div class="faq-item__body">
+              <p>
+                The content is intended for adult audiences interested
+                in online games and responsible digital entertainment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__logo">instasino<span>.nl</span></span>
+          <p class="footer__desc">
+            Independent platform exploring online game trends,
+            formats and digital entertainment culture in the Netherlands.
+          </p>
+        </div>
+
+        <nav class="footer__nav">
+          <div class="footer__col">
+            <span class="footer__title">Explore</span>
+            <a href="#trends">Trends</a>
+            <a href="#formats">Game Formats</a>
+            <a href="#market">Dutch Market</a>
+          </div>
+
+          <div class="footer__col">
+            <span class="footer__title">Information</span>
+            <a href="#responsible">Responsible Play</a>
+            <a href="#faq">FAQ</a>
+          </div>
+
+          <div class="footer__col">
+            <span class="footer__title">Legal</span>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="cookie.html">Cookie Policy</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__divider"></div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          © 2026 instasino.nl — Informational platform focused on digital gaming trends.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- GSAP (animations) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
